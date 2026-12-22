@@ -1,0 +1,1 @@
+# beirut-study-spots
