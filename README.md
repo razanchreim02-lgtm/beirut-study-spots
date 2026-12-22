@@ -3,7 +3,7 @@
 
 A website that helps students find good places to study in Beirut, made by a Business Computing student at USJ.
 
-🔗 **Live website:** https://YOURUSERNAME.github.io/beirut-study-spots
+🔗 **Live website:** https://razanchreim02-lgtm.github.io/beirut-study-spots
 
 ## ✨ What it does
 
